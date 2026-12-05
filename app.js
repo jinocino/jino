@@ -1,7 +1,7 @@
 "use strict";
 // Jino – interfaccia. Logica pura in core.js, dati in db.js, testi in i18n.js.
 
-const APP_VERSION = "1.0.1"; // tenere uguale a VERSION in sw.js
+const APP_VERSION = "1.0.2"; // tenere uguale a VERSION in sw.js
 
 /* ---------------- Stato ---------------- */
 let S = { version: Core.DATA_VERSION, categories: Core.defaultCategories(), operations: [], settings: Core.defaultSettings() };
@@ -325,7 +325,7 @@ function renderStep3() {
     $("dKeepSub").textContent = W.editId ? t("keepDate") : t("weekdays")[Core.parseISO(keep).getDay()];
   }
   $("dOther").value = "";
-  $("dOtherSub").textContent = "📅";
+  $("dOtherSub").innerHTML = '<svg class="ico sm" aria-hidden="true"><use href="#i-calendar"/></svg>';
 }
 $("dToday").onclick = () => saveOp(today());
 $("dYest").onclick = () => saveOp(Core.addDays(today(), -1));

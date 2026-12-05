@@ -17,10 +17,22 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-gear" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.59 2.59A2 2 0 0 0 11.17 2H4a2 2 0 0 0-2 2v7.17a2 2 0 0 0 .59 1.42l8.7 8.7a2.43 2.43 0 0 0 3.42 0l6.58-6.58a2.43 2.43 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r="1.2" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></symbol>
+  <symbol id="i-sheet" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M8 13h8"/><path d="M8 17h8"/><path d="M12 13v4"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></symbol>
+</svg>
 <div class="app" id="app">
 
   <!-- Avviso nuova versione (service worker) -->
-  <button class="updbar" id="updBar" hidden><span>⬆️</span><span data-i18n="updateAvail"></span></button>
+  <button class="updbar" id="updBar" hidden><svg class="ico" aria-hidden="true"><use href="#i-refresh"/></svg><span data-i18n="updateAvail"></span></button>
 
   <!-- ============ HOME ============ -->
   <section class="screen" id="scr-home">
@@ -29,7 +41,7 @@
       <div class="langswitch"><button data-lang="it">IT</button><button data-lang="zh">中文</button></div>
     </div>
     <div class="scroll" id="homeScroll">
-      <button class="banner" id="backupBanner" hidden><span class="bi">💾</span><span class="bt" id="backupBannerTx"></span><b data-i18n="backupNow"></b></button>
+      <button class="banner" id="backupBanner" hidden><span class="bi"><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg></span><span class="bt" id="backupBannerTx"></span><b data-i18n="backupNow"></b></button>
       <div class="kpis">
         <button class="kpi main" data-go="stats">
           <div class="k-label" id="kMonthLbl"></div>
@@ -51,15 +63,15 @@
       <div class="ops" id="ops"></div>
     </div>
     <div class="bottombar">
-      <button class="side-btn" data-go="cats"><div>🏷️<small data-i18n="navCats"></small></div></button>
+      <button class="side-btn" data-go="cats"><div><svg class="ico" aria-hidden="true"><use href="#i-tag"/></svg><small data-i18n="navCats"></small></div></button>
       <button class="addbtn" id="addBtn"><span class="plus">+</span><span data-i18n="add"></span></button>
-      <button class="side-btn" data-go="stats"><div>📊<small data-i18n="navStats"></small></div></button>
+      <button class="side-btn" data-go="stats"><div><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg><small data-i18n="navStats"></small></div></button>
     </div>
   </section>
 
   <!-- ============ RIEPILOGO ============ -->
   <section class="screen" id="scr-stats" hidden>
-    <div class="pagehead"><button class="round" data-go="home" data-i18n-aria="back">‹</button><h2 data-i18n="stats"></h2><button class="round" data-go="settings" data-i18n-aria="settings">⚙️</button></div>
+    <div class="pagehead"><button class="round" data-go="home" data-i18n-aria="back">‹</button><h2 data-i18n="stats"></h2><button class="round" data-go="settings" data-i18n-aria="settings"><svg class="ico" aria-hidden="true"><use href="#i-gear"/></svg></button></div>
     <div class="scroll">
       <div class="mnav"><button class="round" id="mPrev" data-i18n-aria="prev">‹</button><b id="mTitle"></b><button class="round" id="mNext" data-i18n-aria="next">›</button></div>
       <div class="kpis">
@@ -75,7 +87,7 @@
 
   <!-- ============ CATEGORIE ============ -->
   <section class="screen" id="scr-cats" hidden>
-    <div class="pagehead"><button class="round" data-go="home" data-i18n-aria="back">‹</button><h2 data-i18n="navCatsLong"></h2><button class="round" data-go="settings" data-i18n-aria="settings">⚙️</button></div>
+    <div class="pagehead"><button class="round" data-go="home" data-i18n-aria="back">‹</button><h2 data-i18n="navCatsLong"></h2><button class="round" data-go="settings" data-i18n-aria="settings"><svg class="ico" aria-hidden="true"><use href="#i-gear"/></svg></button></div>
     <div class="scroll" id="catsScroll">
       <button class="addcat-wide" id="catAddWide">＋ <span data-i18n="newCat"></span></button>
       <div class="sec" data-i18n="outs"></div>
@@ -95,16 +107,16 @@
 
       <div class="sec" data-i18n="backup"></div>
       <div class="list">
-        <button class="li li-btn" id="expJson"><span class="e">💾</span><div class="t"><span data-i18n="exportBackup"></span><small data-i18n="exportBackupSub"></small></div><span class="chev">›</span></button>
-        <button class="li li-btn" id="impJson"><span class="e">📥</span><div class="t"><span data-i18n="importBackup"></span><small data-i18n="importBackupSub"></small></div><span class="chev">›</span></button>
-        <button class="li li-btn" id="expCsv"><span class="e">📄</span><div class="t"><span data-i18n="exportCsv"></span><small data-i18n="exportCsvSub"></small></div><span class="chev">›</span></button>
+        <button class="li li-btn" id="expJson"><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg></span><div class="t"><span data-i18n="exportBackup"></span><small data-i18n="exportBackupSub"></small></div><span class="chev">›</span></button>
+        <button class="li li-btn" id="impJson"><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-upload"/></svg></span><div class="t"><span data-i18n="importBackup"></span><small data-i18n="importBackupSub"></small></div><span class="chev">›</span></button>
+        <button class="li li-btn" id="expCsv"><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-sheet"/></svg></span><div class="t"><span data-i18n="exportCsv"></span><small data-i18n="exportCsvSub"></small></div><span class="chev">›</span></button>
       </div>
       <p class="hintp" id="lastBackupTx"></p>
 
       <div class="sec" data-i18n="about"></div>
       <div class="list">
-        <div class="li"><span class="e">🔒</span><div class="t"><small class="wrap" data-i18n="localData"></small><small class="wrap" id="persistTx"></small></div></div>
-        <div class="li"><span class="e">ℹ️</span><div class="t"><span class="appname">JIN<i class="dot" aria-hidden="true"></i>O</span><small id="versionTx"></small></div></div>
+        <div class="li"><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg></span><div class="t"><small class="wrap" data-i18n="localData"></small><small class="wrap" id="persistTx"></small></div></div>
+        <div class="li"><span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg></span><div class="t"><span class="appname">JIN<i class="dot" aria-hidden="true"></i>O</span><small id="versionTx"></small></div></div>
       </div>
       <input type="file" id="impFile" accept="application/json,.json" hidden>
     </div>
@@ -147,7 +159,7 @@
         <button class="date-alt keep" id="dKeep" hidden><span data-i18n="keepDate"></span><small id="dKeepSub"></small></button>
         <div class="row2">
           <button class="date-alt" id="dYest"><span data-i18n="yesterday"></span><small id="dYestSub"></small></button>
-          <label class="date-alt"><span data-i18n="otherDay"></span><small id="dOtherSub">📅</small><input type="date" id="dOther"></label>
+          <label class="date-alt"><span data-i18n="otherDay"></span><small id="dOtherSub"><svg class="ico sm" aria-hidden="true"><use href="#i-calendar"/></svg></small><input type="date" id="dOther"></label>
         </div>
         <button class="today-btn" id="dToday"><span data-i18n="today"></span><small id="dTodaySub"></small></button>
       </div>

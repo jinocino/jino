@@ -271,3 +271,18 @@ button:disabled { cursor: default; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+/* ---------- Icone a linea (SVG) ---------- */
+.ico { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; display: block; }
+.ico.sm { width: 15px; height: 15px; stroke-width: 2.2; }
+.round .ico { width: 21px; height: 21px; }
+.pagehead .round[data-go="settings"] { color: var(--primary); }
+.bottombar .side-btn { color: var(--primary); }
+.bottombar .side-btn > div { display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.bottombar .side-btn .ico { width: 24px; height: 24px; }
+.bottombar .side-btn small { color: var(--muted); margin-top: 0; }
+.tile { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; flex: none; background: var(--grad); color: #fff; box-shadow: 0 6px 14px -8px rgba(108,77,255,.8); }
+.tile .ico { width: 20px; height: 20px; }
+.updbar .ico { width: 18px; height: 18px; }
+.banner .bi { color: #c07a00; display: grid; }
+.date-alt small .ico { margin-top: 2px; color: var(--primary); }
