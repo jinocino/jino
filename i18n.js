@@ -4,7 +4,7 @@
 // I nomi delle categorie NON si traducono: sono etichette scelte dall'utente.
 const I18N = {
   it: {
-    appName: "Jino",
+    appName: "JIN·O",
     add: "Aggiungi", navCats: "Categorie", navCatsLong: "Categorie", navStats: "Riepilogo", stats: "Riepilogo",
     month: "Spese {m}", year: "Spese {y}", inShort: "Entrate", balance: "Saldo",
     today: "OGGI", yesterday: "IERI", otherDay: "Altro giorno", keepDate: "Stessa data",
@@ -40,7 +40,7 @@ const I18N = {
     monthsShort: ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"],
   },
   zh: {
-    appName: "Jino",
+    appName: "JIN·O",
     add: "记一笔", navCats: "分类", navCatsLong: "分类管理", navStats: "统计", stats: "统计",
     month: "{m}支出", year: "{y}年支出", inShort: "收入", balance: "结余",
     today: "今天", yesterday: "昨天", otherDay: "其他日期", keepDate: "原日期",

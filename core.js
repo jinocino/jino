@@ -127,7 +127,7 @@ const Core = (() => {
   function makeBackup(state, now = Date.now()) {
     return {
       version: DATA_VERSION,
-      app: "Jino",
+      app: "JIN·O",
       exportedAt: new Date(now).toISOString(),
       categories: state.categories.map((c) => ({ ...c })),
       operations: state.operations.map((o) => ({ ...o })),

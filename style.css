@@ -57,6 +57,8 @@ button:disabled { cursor: default; }
 
 .top { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 18px 6px; }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; letter-spacing: -.4px; white-space: nowrap; }
+.appname { font-weight: 900; letter-spacing: .5px; }
+.appname .dot { display: inline-block; width: .26em; height: .26em; margin: 0 .16em; border-radius: 50%; background: currentColor; vertical-align: .3em; }
 .brand::before { content: "€"; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 11px; background: var(--grad); color: #fff; font-size: 17px; box-shadow: 0 6px 16px -6px rgba(108,77,255,.8); flex: none; }
 .langswitch { display: flex; padding: 3px; border-radius: 999px; background: var(--head); border: 1px solid var(--line); flex: none; }
 .langswitch button { border-radius: 999px; min-width: 48px; padding: 8px 12px; font-size: 13px; font-weight: 600; color: var(--muted); }

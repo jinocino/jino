@@ -3,7 +3,7 @@
 // AD OGNI MODIFICA DEI FILE: aumenta VERSION (e APP_VERSION in app.js).
 // Il telefono scarica i nuovi file e l'app mostra "Nuova versione disponibile, tocca per aggiornare".
 
-const VERSION = "1.0.0";
+const VERSION = "1.0.1";
 const CACHE = "contaspese-" + VERSION;
 const ASSETS = [
   "./",

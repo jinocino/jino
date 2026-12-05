@@ -1,7 +1,7 @@
 "use strict";
 // Jino – interfaccia. Logica pura in core.js, dati in db.js, testi in i18n.js.
 
-const APP_VERSION = "1.0.0"; // tenere uguale a VERSION in sw.js
+const APP_VERSION = "1.0.1"; // tenere uguale a VERSION in sw.js
 
 /* ---------------- Stato ---------------- */
 let S = { version: Core.DATA_VERSION, categories: Core.defaultCategories(), operations: [], settings: Core.defaultSettings() };
